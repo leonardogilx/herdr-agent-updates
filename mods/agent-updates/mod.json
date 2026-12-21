@@ -1,0 +1,9 @@
+{
+  "place": "none",
+  "title": "Agent Updates",
+  "overlay": {
+    "kind": "popup",
+    "width": 380,
+    "height": 460
+  }
+}
